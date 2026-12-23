@@ -2,7 +2,7 @@
 <br>
 👀 I’m passionate about web development and programming. I love exploring new challenges and always strive to grow personally and professionally. Learning is a life-long journey, and I am committed to evolving by learning from my experiences. This mindset helps me continuously improve my skills and perspective.
 <br>
-🌱 Right now, I’m focusing on back-end development and deepening my knowledge of Entity Framework.
+🌱 Right now, I’m focused on automated testing and QA (xUnit, Vitest, and Playwright) to complement my full-stack .NET, React, and AI/LLM work.
 <br>
 💞️ I’m eager to collaborate on projects where I can contribute, learn, and further develop. I believe in the power of collaboration and community, where mutual support and shared knowledge help everyone grow.
 <br>
